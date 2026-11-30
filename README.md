@@ -2,6 +2,8 @@
 
 零抽成、全方位雲端點餐與即時接單解決方案的單頁式形象網站。
 
+🔗 **線上瀏覽**：<https://et8308202009-rgb.github.io/chuangfeng-smart-pos/>
+
 ## 網站內容
 
 - **核心優勢**：桌牌 QR Code 點餐、KDS 廚房看板、雲端出單中繼、菜單與限量庫存、Google 五星導流、六大營運報表
@@ -28,7 +30,11 @@ python -m http.server 8080
 
 ## 部署
 
-本專案透過 GitHub Pages 從 `main` 分支根目錄發布。
+本專案透過 GitHub Pages 從 `main` 分支根目錄發布：
+
+<https://et8308202009-rgb.github.io/chuangfeng-smart-pos/>
+
+推送至 `main` 後，GitHub Pages 會自動重新建置。
 
 ## 聯絡資訊
 
