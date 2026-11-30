@@ -1,0 +1,10 @@
+# 本機預覽與截圖產物
+preview*.png
+*-check.png
+mobile-*.png
+desktop-*.png
+m-seg*.png
+ml-*.png
+dl-*.png
+shot.mjs
+test.mjs
